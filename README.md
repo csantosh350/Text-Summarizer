@@ -10,6 +10,9 @@ The system includes:
 - 🌐 Interactive web UI for user input/output
 
 ---
+<img src="Demo/Text-Summarizer.png" alt="Text-Summarizer" width="1000"/>
+
+---
 
 ## 🧱 Tech Stack
 
